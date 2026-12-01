@@ -1089,6 +1089,41 @@ CATEGORIES:Technical English 1
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:bb26-ifs-abgabe-1@bfh-lektionen
+DTSTAMP:20261201T124000Z
+DTSTART;TZID=Europe/Zurich:20261204T073000
+DTEND;TZID=Europe/Zurich:20261204T080000
+SUMMARY:Inferenzstatistik ABGABE: Übung 2: z-Test und Übung 3: t-Test
+LOCATION:Moodle
+DESCRIPTION:Heute bis 08:00 auf Moodle abgeben: Übung 2: z-Test und Übu
+ ng 3: t-Test (pdf\, docx\, jpg oder png). Keine Nachreichung.
+CATEGORIES:Inferenzstatistik
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 Tagen: Inferenzstatistik ABGABE: Übung 2: z-Test und Ü
+ bung 3: t-Test
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 4 Tagen: Inferenzstatistik ABGABE: Übung 2: z-Test und Ü
+ bung 3: t-Test
+TRIGGER:-P4D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 Tagen: Inferenzstatistik ABGABE: Übung 2: z-Test und Ü
+ bung 3: t-Test
+TRIGGER:-P2D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Inferenzstatistik ABGABE: Übung 2: z-Test und Übung
+  3: t-Test
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:bb26-20261204-0815-ifs-54@bfh-lektionen
 DTSTAMP:20261023T034623Z
 DTSTART;TZID=Europe/Zurich:20261204T081500
@@ -1257,6 +1292,43 @@ DESCRIPTION:Modul: Technical English 1\nArt: Seminar\nForm: Online\nTechn
  s (Presentation\, Handout).\nFCE: Review and Revision.
 CATEGORIES:Technical English 1
 TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:bb26-ifs-abgabe-2@bfh-lektionen
+DTSTAMP:20261201T124000Z
+DTSTART;TZID=Europe/Zurich:20261218T073000
+DTEND;TZID=Europe/Zurich:20261218T080000
+SUMMARY:Inferenzstatistik ABGABE: Übung 4: Wilcoxon\, Übung 5: unabhän
+ gige Stichproben und Übung 6: Chi-Quadrat
+LOCATION:Moodle
+DESCRIPTION:Heute bis 08:00 auf Moodle abgeben: Übung 4: Wilcoxon\, Übu
+ ng 5: unabhängige Stichproben und Übung 6: Chi-Quadrat (pdf\, docx\, jp
+ g oder png). Keine Nachreichung.
+CATEGORIES:Inferenzstatistik
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 Tagen: Inferenzstatistik ABGABE: Übung 4: Wilcoxon\, Ü
+ bung 5: unabhängige Stichproben und Übung 6: Chi-Quadrat
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 4 Tagen: Inferenzstatistik ABGABE: Übung 4: Wilcoxon\, Ü
+ bung 5: unabhängige Stichproben und Übung 6: Chi-Quadrat
+TRIGGER:-P4D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 Tagen: Inferenzstatistik ABGABE: Übung 4: Wilcoxon\, Ü
+ bung 5: unabhängige Stichproben und Übung 6: Chi-Quadrat
+TRIGGER:-P2D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Inferenzstatistik ABGABE: Übung 4: Wilcoxon\, Übung
+  5: unabhängige Stichproben und Übung 6: Chi-Quadrat
+TRIGGER:-P1D
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bb26-20261218-0815-ifs-64@bfh-lektionen
@@ -1471,6 +1543,42 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Morgen: Englisch: PRÜFUNG: End of Module Examination 1 (100 
  %)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bb26-ifs-abgabe-3@bfh-lektionen
+DTSTAMP:20261201T124000Z
+DTSTART;TZID=Europe/Zurich:20270122T073000
+DTEND;TZID=Europe/Zurich:20270122T080000
+SUMMARY:Inferenzstatistik ABGABE: Übung 7: Korrelation und Übung 8: Reg
+ ression
+LOCATION:Moodle
+DESCRIPTION:Heute bis 08:00 auf Moodle abgeben: Übung 7: Korrelation und
+  Übung 8: Regression (pdf\, docx\, jpg oder png). Keine Nachreichung.
+CATEGORIES:Inferenzstatistik
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 Tagen: Inferenzstatistik ABGABE: Übung 7: Korrelation u
+ nd Übung 8: Regression
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 4 Tagen: Inferenzstatistik ABGABE: Übung 7: Korrelation u
+ nd Übung 8: Regression
+TRIGGER:-P4D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 Tagen: Inferenzstatistik ABGABE: Übung 7: Korrelation u
+ nd Übung 8: Regression
+TRIGGER:-P2D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Inferenzstatistik ABGABE: Übung 7: Korrelation und 
+ Übung 8: Regression
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
