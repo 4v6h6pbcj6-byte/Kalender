@@ -1423,11 +1423,12 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:bb26-20270112-0815-wu544189@bfh-lektionen
-DTSTAMP:20261128T044627Z
+DTSTAMP:20261203T044624Z
 DTSTART;TZID=Europe/Zurich:20270112T081500
 DTEND;TZID=Europe/Zurich:20270112T100000
 SUMMARY:GÖP: VL: Planetary Health - Kreislaufwirtschaft
-LOCATION:Ort noch offen (siehe WebUntis)
+LOCATION:SPEN-A 255\, BFH Gesundheit\, Binningerstrasse 2\, 4142 München
+ stein
 DESCRIPTION:Modul: Gesundheitsökonomie und Gesundheitspolitik\nAus WebUn
  tis übernommen (automatisch).
 CATEGORIES:Gesundheitsökonomie und Gesundheitspolitik

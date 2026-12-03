@@ -3420,7 +3420,9 @@ null
 "cancelled": [],
 "start": "0815",
 "end": "1000",
-"rooms": [],
+"rooms": [
+"SPEN-A 255"
+],
 "lessonIds": [
 544189
 ]
