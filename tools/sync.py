@@ -13,10 +13,20 @@ SUBJNAME={'SBG_MTR':'Studienbegleitung','PRO':'Prof. Pflege','KA1':'KA 1','DST':
 CATNAME={'SBG_MTR':'Studienbegleitung','PRO':'Professionelle Pflege','KA1':'Klinisches Assessment 1','DST':'Deskriptive Statistik','IFS':'Inferenzstatistik','GÖP':'Gesundheitsökonomie und Gesundheitspolitik','TE1':'Technical English 1','TE2':'Technical English 2','KA2':'Klinisches Assessment 2','BWF':'Basiswissen Forschung','SPE':'Systemische Pflege und Ethik','BEH':'Beratung und eHealth','BSC_PFL':'BFH'}
 ADDR='BFH Gesundheit\\, Binningerstrasse 2\\, 4142 Münchenstein'
 ONLINE='Online (Link auf Moodle / MS Teams)'
+SCREENCAST='Screencast auf Moodle (zeitlich frei)'   # WebUntis-Raum «Online-G-SC»
+def ist_sc(rooms): return bool(rooms) and all('G-SC' in r for r in rooms)
+def mark_sc(ev):
+    # Screencast: Ort und Titel anpassen, Zeit bleibt belegt (Wunsch 03.12.2026)
+    setf(ev,'LOCATION',SCREENCAST)
+    _,s=key(ev,'SUMMARY'); s=s or ''
+    if '(Screencast)' not in s: setf(ev,'SUMMARY',s.replace(' (online)','')+' (Screencast)')
+    k,d=key(ev,'DESCRIPTION')
+    if d and 'Form: Online' in d: ev['fields'][k]=d.replace('Form: Online','Form: Screencast auf Moodle')
 def hm(s): return int(s[:2])*60+int(s[2:])
 def fmt(m): return f"{m//60:02d}{m%60:02d}"
 def dstr(d): return f"{d[6:8]}.{d[4:6]}."
 def loc_for(rooms):
+    if ist_sc(rooms): return SCREENCAST
     rs=roomstr(rooms)
     if rs: return f"{rs}\\, {ADDR}"
     return ONLINE if rooms else 'Ort noch offen (siehe WebUntis)'
@@ -95,6 +105,9 @@ def main(init=False, raw=None):
         known|=set(p['id'] for p in ps)
         hint='' if any(p['lessonId'] in mine for p in ps) else ' (neue Lektion, bitte prüfen, ob sie deine Gruppe betrifft)'
         changes.append(f"NEU: {dstr(d)} {SUBJNAME.get(ps[0]['subj'],ps[0]['subj'])}: {ps[0]['text']} {min(p['start'] for p in ps)[:2]}:{min(p['start'] for p in ps)[2:]}{hint}")
+    for ev in evs:
+        b=base['events'].get(key(ev,'UID')[1])
+        if b and ist_sc(b['rooms']): mark_sc(ev)
     base['known']=sorted(known|covered); base['mine']=sorted(mine)
     evs.sort(key=lambda e:(key(e,'DTSTART')[1] or ''))
     weg=[e for e in evs if (key(e,'SUMMARY')[1] or '').startswith('ENTFÄLLT')]

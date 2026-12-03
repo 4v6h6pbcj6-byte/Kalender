@@ -65,12 +65,12 @@ UID:bb26-20261008-1115-pp-2@bfh-lektionen
 DTSTAMP:20260928T214710Z
 DTSTART;TZID=Europe/Zurich:20261008T111500
 DTEND;TZID=Europe/Zurich:20261008T120000
-SUMMARY:Prof. Pflege: Einführung PBL (online)
-LOCATION:Online (Link auf Moodle / MS Teams)
-DESCRIPTION:Modul: Professionelle Pflege\nArt: Einführung\nForm: Online\
- nVorher: Screencast «Einführung in das Problem Based Learning» auf Moo
- dle (ca. 30 Min.). Bereitet auf die PBL-Sequenzen der Themen 5 bis 7 vor.
- \nPräsenzpflicht PBL-Tutorate: mindestens 80 %.
+SUMMARY:Prof. Pflege: Einführung PBL (Screencast)
+LOCATION:Screencast auf Moodle (zeitlich frei)
+DESCRIPTION:Modul: Professionelle Pflege\nArt: Einführung\nForm: Screenc
+ ast auf Moodle\nVorher: Screencast «Einführung in das Problem Based Lea
+ rning» auf Moodle (ca. 30 Min.). Bereitet auf die PBL-Sequenzen der Them
+ en 5 bis 7 vor.\nPräsenzpflicht PBL-Tutorate: mindestens 80 %.
 CATEGORIES:Professionelle Pflege
 TRANSP:OPAQUE
 END:VEVENT
@@ -1152,10 +1152,10 @@ UID:bb26-20261204-1315-ifs-56@bfh-lektionen
 DTSTAMP:20261114T044615Z
 DTSTART;TZID=Europe/Zurich:20261204T141500
 DTEND;TZID=Europe/Zurich:20261204T150000
-SUMMARY:Inferenzstatistik: Chi-Quadrat (online)
-LOCATION:Online (Link auf Moodle / MS Teams)
-DESCRIPTION:Modul: Inferenzstatistik\nArt: Vorlesung\nForm: Online\nModul
- handbuch noch nicht verfügbar.
+SUMMARY:Inferenzstatistik: Chi-Quadrat (Screencast)
+LOCATION:Screencast auf Moodle (zeitlich frei)
+DESCRIPTION:Modul: Inferenzstatistik\nArt: Vorlesung\nForm: Screencast au
+ f Moodle\nModulhandbuch noch nicht verfügbar.
 CATEGORIES:Inferenzstatistik
 TRANSP:OPAQUE
 END:VEVENT
@@ -1164,8 +1164,8 @@ UID:bb26-20261204-1515-wu544252@bfh-lektionen
 DTSTAMP:20261114T044615Z
 DTSTART;TZID=Europe/Zurich:20261204T151500
 DTEND;TZID=Europe/Zurich:20261204T160000
-SUMMARY:Inferenzstatistik: VL: Chisquare
-LOCATION:Online (Link auf Moodle / MS Teams)
+SUMMARY:Inferenzstatistik: VL: Chisquare (Screencast)
+LOCATION:Screencast auf Moodle (zeitlich frei)
 DESCRIPTION:Modul: Inferenzstatistik\nAus WebUntis übernommen (automatis
  ch).
 CATEGORIES:Inferenzstatistik
@@ -2529,8 +2529,8 @@ DTSTAMP:20261025T093236Z
 DTSTART;TZID=Europe/Zurich:20270504T151500
 DTEND;TZID=Europe/Zurich:20270504T160000
 SUMMARY:Syst. Pflege: BSS 1: Freiheitsbeschränkende Massnahmen bei Erwac
- hsenen und Kindern
-LOCATION:Online (Link auf Moodle / MS Teams)
+ hsenen und Kindern (Screencast)
+LOCATION:Screencast auf Moodle (zeitlich frei)
 DESCRIPTION:Modul: Systemische Pflege und Ethik\nAus WebUntis übernommen
   (automatisch).
 CATEGORIES:Systemische Pflege und Ethik
@@ -2542,8 +2542,8 @@ DTSTAMP:20261025T093236Z
 DTSTART;TZID=Europe/Zurich:20270504T161500
 DTEND;TZID=Europe/Zurich:20270504T170000
 SUMMARY:Syst. Pflege: BSS 3: Sicherheitskultur\, Umgang mit 1st/2nd Victi
- ms
-LOCATION:Online (Link auf Moodle / MS Teams)
+ ms (Screencast)
+LOCATION:Screencast auf Moodle (zeitlich frei)
 DESCRIPTION:Modul: Systemische Pflege und Ethik\nAus WebUntis übernommen
   (automatisch).
 CATEGORIES:Systemische Pflege und Ethik
@@ -2606,8 +2606,8 @@ UID:bb26-20270514-1315-wu552229@bfh-lektionen
 DTSTAMP:20261025T093236Z
 DTSTART;TZID=Europe/Zurich:20270514T131500
 DTEND;TZID=Europe/Zurich:20270514T140000
-SUMMARY:Syst. Pflege: BSS 2: Klinische Ethik in der Schweiz
-LOCATION:Online (Link auf Moodle / MS Teams)
+SUMMARY:Syst. Pflege: BSS 2: Klinische Ethik in der Schweiz (Screencast)
+LOCATION:Screencast auf Moodle (zeitlich frei)
 DESCRIPTION:Modul: Systemische Pflege und Ethik\nAus WebUntis übernommen
   (automatisch).
 CATEGORIES:Systemische Pflege und Ethik
@@ -2644,8 +2644,8 @@ UID:bb26-20270518-1615-wu552235@bfh-lektionen
 DTSTAMP:20261025T093236Z
 DTSTART;TZID=Europe/Zurich:20270518T161500
 DTEND;TZID=Europe/Zurich:20270518T170000
-SUMMARY:Syst. Pflege: BSS 4: Case & Care Management
-LOCATION:Online (Link auf Moodle / MS Teams)
+SUMMARY:Syst. Pflege: BSS 4: Case & Care Management (Screencast)
+LOCATION:Screencast auf Moodle (zeitlich frei)
 DESCRIPTION:Modul: Systemische Pflege und Ethik\nAus WebUntis übernommen
   (automatisch).
 CATEGORIES:Systemische Pflege und Ethik
@@ -2989,8 +2989,8 @@ UID:bb26-20270615-1515-wu552220@bfh-lektionen
 DTSTAMP:20261025T093236Z
 DTSTART;TZID=Europe/Zurich:20270615T151500
 DTEND;TZID=Europe/Zurich:20270615T170000
-SUMMARY:Syst. Pflege: VL: Pflegende Angehörige
-LOCATION:Online (Link auf Moodle / MS Teams)
+SUMMARY:Syst. Pflege: VL: Pflegende Angehörige (Screencast)
+LOCATION:Screencast auf Moodle (zeitlich frei)
 DESCRIPTION:Modul: Systemische Pflege und Ethik\nAus WebUntis übernommen
   (automatisch).
 CATEGORIES:Systemische Pflege und Ethik
@@ -3079,7 +3079,7 @@ DTSTAMP:20261029T044617Z
 DTSTART;TZID=Europe/Zurich:20270629T081500
 DTEND;TZID=Europe/Zurich:20270629T100000
 SUMMARY:Forschung: VL(Screencast): Ethik und Forschung
-LOCATION:Online (Link auf Moodle / MS Teams)
+LOCATION:Screencast auf Moodle (zeitlich frei)
 DESCRIPTION:Modul: Basiswissen Forschung\nAus WebUntis übernommen (autom
  atisch).
 CATEGORIES:Basiswissen Forschung
