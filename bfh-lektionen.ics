@@ -3190,4 +3190,36 @@ DESCRIPTION:Modul: Technical English 2\nAus WebUntis übernommen (automat
 CATEGORIES:Technical English 2
 TRANSP:OPAQUE
 END:VEVENT
+BEGIN:VEVENT
+UID:bb26-goep-abgabe-1@bfh-lektionen
+DTSTAMP:20261207T170000Z
+DTSTART;TZID=Europe/Zurich:20270129T073000
+DTEND;TZID=Europe/Zurich:20270129T080000
+SUMMARY:GÖP ABGABE: Positionspapier (bis 12:00)
+LOCATION:Moodle
+DESCRIPTION:Heute bis 12:00 als PDF auf Moodle hochladen: Positionspapier (
+ Five-Paragraph Essay\, 800 Wörter ± 10 %\, Einzelarbeit\, zählt 60 %). 
+ Verspätete Einreichung = Note 1.
+CATEGORIES:Gesundheitsökonomie und Gesundheitspolitik
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 7 Tagen: GÖP ABGABE: Positionspapier (bis 12:00)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 4 Tagen: GÖP ABGABE: Positionspapier (bis 12:00)
+TRIGGER:-P4D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 Tagen: GÖP ABGABE: Positionspapier (bis 12:00)
+TRIGGER:-P2D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: GÖP ABGABE: Positionspapier (bis 12:00)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
 END:VCALENDAR
