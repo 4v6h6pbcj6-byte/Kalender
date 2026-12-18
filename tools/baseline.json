@@ -4226,7 +4226,7 @@ null
 "DTEND;TZID=Europe/Zurich": "20261120T100000",
 "SUMMARY": "ENTF\u00c4LLT: Inferenzstatistik: z-Test",
 "LOCATION": "SPEN-A 425\\, BFH Gesundheit\\, Binningerstrasse 2\\, 4142 M\u00fcnchenstein",
-"DESCRIPTION": "Modul: Inferenzstatistik\\nArt: Vorlesung\\nForm: Pr\u00e4senz vor Ort\\nModulhandbuch noch nicht verf\u00fcgbar.",
+"DESCRIPTION": "Modul: Inferenzstatistik\\nArt: Vorlesung\\nForm: Pr\u00e4senz vor Ort",
 "CATEGORIES": "Inferenzstatistik",
 "TRANSP": "OPAQUE"
 },
@@ -4250,7 +4250,7 @@ null
 "DTEND;TZID=Europe/Zurich": "20261120T120000",
 "SUMMARY": "ENTF\u00c4LLT: Inferenzstatistik: t-Test",
 "LOCATION": "SPEN-A 425\\, BFH Gesundheit\\, Binningerstrasse 2\\, 4142 M\u00fcnchenstein",
-"DESCRIPTION": "Modul: Inferenzstatistik\\nArt: Vorlesung\\nForm: Pr\u00e4senz vor Ort\\nModulhandbuch noch nicht verf\u00fcgbar.",
+"DESCRIPTION": "Modul: Inferenzstatistik\\nArt: Vorlesung\\nForm: Pr\u00e4senz vor Ort",
 "CATEGORIES": "Inferenzstatistik",
 "TRANSP": "OPAQUE"
 },
@@ -4274,7 +4274,7 @@ null
 "DTEND;TZID=Europe/Zurich": "20270122T100000",
 "SUMMARY": "ENTF\u00c4LLT: Inferenzstatistik: Repetitorium",
 "LOCATION": "SPEN-A 255 / 256\\, BFH Gesundheit\\, Binningerstrasse 2\\, 4142 M\u00fcnchenstein",
-"DESCRIPTION": "Modul: Inferenzstatistik\\nArt: Vorlesung\\nForm: Pr\u00e4senz vor Ort\\nModulhandbuch noch nicht verf\u00fcgbar.",
+"DESCRIPTION": "Modul: Inferenzstatistik\\nArt: Vorlesung\\nForm: Pr\u00e4senz vor Ort",
 "CATEGORIES": "Inferenzstatistik",
 "TRANSP": "OPAQUE"
 },
