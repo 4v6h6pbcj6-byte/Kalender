@@ -1512,11 +1512,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bb26-20270121-1315-te-75@bfh-lektionen
-DTSTAMP:20260928T214710Z
+DTSTAMP:20261218T044626Z
 DTSTART;TZID=Europe/Zurich:20270121T131500
 DTEND;TZID=Europe/Zurich:20270121T150000
 SUMMARY:🔴 Englisch: PRÜFUNG: End of Module Examination 1 (100 %)
-LOCATION:SPEN-A 232\, BFH Gesundheit\, Binningerstrasse 2\, 4142 München
+LOCATION:SPEN-A 411\, BFH Gesundheit\, Binningerstrasse 2\, 4142 München
  stein
 DESCRIPTION:Morgen: Englisch: PRÜFUNG: End of Module Examination 1 (100 
  %)
