@@ -873,8 +873,10 @@ DTSTART;TZID=Europe/Zurich:20261110T151500
 DTEND;TZID=Europe/Zurich:20261110T170000
 SUMMARY:Inferenzstatistik: Moduleinführung\; Vertrauensintervall
 LOCATION:Online (Link auf Moodle / MS Teams)
-DESCRIPTION:Modul: Inferenzstatistik\nArt: Vorlesung\nForm: Präsenz vor 
- Ort\nModulhandbuch noch nicht verfügbar.
+DESCRIPTION:Modul: Inferenzstatistik\nArt: Vorlesung\nForm: Online\nThema
+  1 Vertrauensintervall.\nLiteratur (weiterführend\, nicht Pflicht): Mül
+ ler S. 99–101.\nNachbereitung: Übung 1 lösen und mit Lösung 1 vergle
+ ichen (keine Abgabe).
 CATEGORIES:Inferenzstatistik
 TRANSP:OPAQUE
 END:VEVENT
@@ -954,8 +956,10 @@ DTSTART;TZID=Europe/Zurich:20261120T081500
 DTEND;TZID=Europe/Zurich:20261120T100000
 SUMMARY:Inferenzstatistik: VL: z-Test
 LOCATION:Online (Link auf Moodle / MS Teams)
-DESCRIPTION:Modul: Inferenzstatistik\nAus WebUntis übernommen (automatis
- ch).
+DESCRIPTION:Modul: Inferenzstatistik\nArt: Vorlesung\nForm: Online\nThema
+  2 z-Test.\nLiteratur (weiterführend\, nicht Pflicht): Jesussek S. 72–
+ 84 und 89–92 (oben)\; Müller S. 103–113.\nNachbereitung: Übung 2 l
+ ösen\, Abgabe Moodle bis Fr 04.12.\, 08:00.
 CATEGORIES:Inferenzstatistik
 TRANSP:OPAQUE
 END:VEVENT
@@ -966,8 +970,10 @@ DTSTART;TZID=Europe/Zurich:20261120T101500
 DTEND;TZID=Europe/Zurich:20261120T120000
 SUMMARY:Inferenzstatistik: VL: t-Test
 LOCATION:Online (Link auf Moodle / MS Teams)
-DESCRIPTION:Modul: Inferenzstatistik\nAus WebUntis übernommen (automatis
- ch).
+DESCRIPTION:Modul: Inferenzstatistik\nArt: Vorlesung\nForm: Online\nThema
+  3 t-Test.\nLiteratur (weiterführend\, nicht Pflicht): Jesussek S. 107
+ –112\, 131–137 und 140 (oben)\; Müller S. 115–120.\nNachbereitung:
+  Übung 3 lösen\, Abgabe Moodle bis Fr 04.12.\, 08:00.
 CATEGORIES:Inferenzstatistik
 TRANSP:OPAQUE
 END:VEVENT
@@ -1014,7 +1020,8 @@ SUMMARY:Inferenzstatistik: z-Test / t-Test
 LOCATION:SPEN-A 425\, BFH Gesundheit\, Binningerstrasse 2\, 4142 München
  stein
 DESCRIPTION:Modul: Inferenzstatistik\nArt: Seminar\nForm: Präsenz vor Or
- t\nModulhandbuch noch nicht verfügbar.
+ t\nThemen 2 und 3 z-Test und t-Test: Übungen 2 und 3 (Abgabe Moodle bis 
+ Fr 04.12.\, 08:00).
 CATEGORIES:Inferenzstatistik
 TRANSP:OPAQUE
 END:VEVENT
@@ -1130,8 +1137,10 @@ DTSTART;TZID=Europe/Zurich:20261204T081500
 DTEND;TZID=Europe/Zurich:20261204T100000
 SUMMARY:Inferenzstatistik: Wilcoxon
 LOCATION:Online (Link auf Moodle / MS Teams)
-DESCRIPTION:Modul: Inferenzstatistik\nArt: Vorlesung\nForm: Präsenz vor 
- Ort\nModulhandbuch noch nicht verfügbar.
+DESCRIPTION:Modul: Inferenzstatistik\nArt: Vorlesung\nForm: Online\nThema
+  4 Wilcoxon-Test.\nLiteratur (weiterführend\, nicht Pflicht): Jesussek S
+ . 85 (unten) und 147–150 (oben)\; Müller S. 119–120.\nNachbereitung:
+  Übung 4 lösen\, Abgabe Moodle bis Fr 18.12.\, 08:00.
 CATEGORIES:Inferenzstatistik
 TRANSP:OPAQUE
 END:VEVENT
@@ -1142,8 +1151,11 @@ DTSTART;TZID=Europe/Zurich:20261204T101500
 DTEND;TZID=Europe/Zurich:20261204T120000
 SUMMARY:Inferenzstatistik: Test unabhängige Stichproben
 LOCATION:Online (Link auf Moodle / MS Teams)
-DESCRIPTION:Modul: Inferenzstatistik\nArt: Vorlesung\nForm: Präsenz vor 
- Ort\nModulhandbuch noch nicht verfügbar.
+DESCRIPTION:Modul: Inferenzstatistik\nArt: Vorlesung\nForm: Online\nThema
+  5 Tests für unabhängige Stichproben.\nLiteratur (weiterführend\, nich
+ t Pflicht): Jesussek S. 117–125\, 129\, 141–144 und 146 (unten)\; Mü
+ ller S. 120–122.\nNachbereitung: Übung 5 lösen\, Abgabe Moodle bis Fr
+  18.12.\, 08:00.
 CATEGORIES:Inferenzstatistik
 TRANSP:OPAQUE
 END:VEVENT
@@ -1155,7 +1167,10 @@ DTEND;TZID=Europe/Zurich:20261204T150000
 SUMMARY:Inferenzstatistik: Chi-Quadrat (Screencast)
 LOCATION:Screencast auf Moodle (zeitlich frei)
 DESCRIPTION:Modul: Inferenzstatistik\nArt: Vorlesung\nForm: Screencast au
- f Moodle\nModulhandbuch noch nicht verfügbar.
+ f Moodle\nThema 6 Chisquare-Test. Screencast der Vorlesung vor dem 04.12.
+  erarbeiten (Empfehlung Moduleinführung\, Folie 13).\nLiteratur (weiterf
+ ührend\, nicht Pflicht): Jesussek S. 161–165\; Müller S. 132–137.\n
+ Nachbereitung: Übung 6 lösen\, Abgabe Moodle bis Fr 18.12.\, 08:00.
 CATEGORIES:Inferenzstatistik
 TRANSP:OPAQUE
 END:VEVENT
@@ -1166,8 +1181,11 @@ DTSTART;TZID=Europe/Zurich:20261204T151500
 DTEND;TZID=Europe/Zurich:20261204T160000
 SUMMARY:Inferenzstatistik: VL: Chisquare (Screencast)
 LOCATION:Screencast auf Moodle (zeitlich frei)
-DESCRIPTION:Modul: Inferenzstatistik\nAus WebUntis übernommen (automatis
- ch).
+DESCRIPTION:Modul: Inferenzstatistik\nArt: Vorlesung\nForm: Screencast au
+ f Moodle\nThema 6 Chisquare-Test. Screencast der Vorlesung vor dem 04.12.
+  erarbeiten (Empfehlung Moduleinführung\, Folie 13).\nLiteratur (weiterf
+ ührend\, nicht Pflicht): Jesussek S. 161–165\; Müller S. 132–137.\n
+ Nachbereitung: Übung 6 lösen\, Abgabe Moodle bis Fr 18.12.\, 08:00.
 CATEGORIES:Inferenzstatistik
 TRANSP:OPAQUE
 END:VEVENT
@@ -1256,7 +1274,10 @@ SUMMARY:Inferenzstatistik: Wilcoxon / unabhängige Stichproben / Chi-Quad
 LOCATION:SPEN-A 425\, BFH Gesundheit\, Binningerstrasse 2\, 4142 München
  stein
 DESCRIPTION:Modul: Inferenzstatistik\nArt: Seminar\nForm: Präsenz vor Or
- t\nModulhandbuch noch nicht verfügbar.
+ t\nThemen 4 bis 6 Wilcoxon\, unabhängige Stichproben\, Chisquare: Übung
+ en 4 bis 6 (Abgabe Moodle bis Fr 18.12.\, 08:00).\nLiteratur (weiterführ
+ end\, nicht Pflicht): Chisquare: Jesussek S. 161–165\; Müller S. 132
+ –137.
 CATEGORIES:Inferenzstatistik
 TRANSP:OPAQUE
 END:VEVENT
@@ -1343,8 +1364,10 @@ DTSTART;TZID=Europe/Zurich:20261218T081500
 DTEND;TZID=Europe/Zurich:20261218T100000
 SUMMARY:Inferenzstatistik: Korrelation
 LOCATION:Online (Link auf Moodle / MS Teams)
-DESCRIPTION:Modul: Inferenzstatistik\nArt: Vorlesung\nForm: Präsenz vor 
- Ort\nModulhandbuch noch nicht verfügbar.
+DESCRIPTION:Modul: Inferenzstatistik\nArt: Vorlesung\nForm: Online\nThema
+  7 Korrelation.\nLiteratur (weiterführend\, nicht Pflicht): Jesussek S. 
+ 192–194\, 196–198\, 201 ff.\; Müller S. 39–43.\nNachbereitung: Üb
+ ung 7 lösen\, Abgabe Moodle bis Fr 22.01.2027\, 08:00.
 CATEGORIES:Inferenzstatistik
 TRANSP:OPAQUE
 END:VEVENT
@@ -1355,8 +1378,10 @@ DTSTART;TZID=Europe/Zurich:20261218T101500
 DTEND;TZID=Europe/Zurich:20261218T120000
 SUMMARY:Inferenzstatistik: Regression
 LOCATION:Online (Link auf Moodle / MS Teams)
-DESCRIPTION:Modul: Inferenzstatistik\nArt: Vorlesung\nForm: Präsenz vor 
- Ort\nModulhandbuch noch nicht verfügbar.
+DESCRIPTION:Modul: Inferenzstatistik\nArt: Vorlesung\nForm: Online\nThema
+  8 Einfache lineare Regression.\nLiteratur (weiterführend\, nicht Pflich
+ t): Müller S. 43–45 und 169–178.\nNachbereitung: Übung 8 lösen\, A
+ bgabe Moodle bis Fr 22.01.2027\, 08:00.
 CATEGORIES:Inferenzstatistik
 TRANSP:OPAQUE
 END:VEVENT
@@ -1463,7 +1488,8 @@ SUMMARY:Inferenzstatistik: Korrelation / Regression
 LOCATION:SPEN-A 255\, BFH Gesundheit\, Binningerstrasse 2\, 4142 München
  stein
 DESCRIPTION:Modul: Inferenzstatistik\nArt: Seminar\nForm: Präsenz vor Or
- t\nModulhandbuch noch nicht verfügbar.
+ t\nThemen 7 und 8 Korrelation und Regression: Übungen 7 und 8 (Abgabe Mo
+ odle bis Fr 22.01.2027\, 08:00).
 CATEGORIES:Inferenzstatistik
 TRANSP:OPAQUE
 END:VEVENT
@@ -1635,8 +1661,8 @@ DTEND;TZID=Europe/Zurich:20270122T120000
 SUMMARY:Inferenzstatistik: VL: Repetitorium
 LOCATION:SPEN-A 255 / 256\, BFH Gesundheit\, Binningerstrasse 2\, 4142 M
  ünchenstein
-DESCRIPTION:Modul: Inferenzstatistik\nAus WebUntis übernommen (automatis
- ch).
+DESCRIPTION:Modul: Inferenzstatistik\nArt: Vorlesung\nForm: Präsenz vor 
+ Ort\nRepetitorium. Vorbereitung: offene Fragen vorher sammeln.
 CATEGORIES:Inferenzstatistik
 TRANSP:OPAQUE
 END:VEVENT
@@ -1876,8 +1902,11 @@ DTEND;TZID=Europe/Zurich:20270205T120000
 SUMMARY:🔴 Inferenzstatistik: PRÜFUNG: Modulabschlussprüfung
 LOCATION:SPEN-A 411\, BFH Gesundheit\, Binningerstrasse 2\, 4142 München
  stein
-DESCRIPTION:Modul: Inferenzstatistik\nAus WebUntis übernommen (automatis
- ch).
+DESCRIPTION:Modul: Inferenzstatistik\nArt: Prüfung\nForm: Präsenz vor O
+ rt\nModulabschlussprüfung (70 %)\, 90 Min.\, laut Handbuch 10:15–11:45
+  (WebUntis bis 12:00): alle Vorlesungen und Übungen.\nHilfsmittel: Zusam
+ menfassung 2 A4-Seiten (1 Blatt beidseitig\, handschriftlich)\, Tabellen\
+ , Taschenrechner.
 CATEGORIES:Inferenzstatistik
 TRANSP:OPAQUE
 BEGIN:VALARM
