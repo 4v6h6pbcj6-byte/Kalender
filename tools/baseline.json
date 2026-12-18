@@ -4298,7 +4298,7 @@ null
 "DTEND;TZID=Europe/Zurich": "20270122T120000",
 "SUMMARY": "ENTF\u00c4LLT: G\u00d6P: Beratung Positionspapier",
 "LOCATION": "SPEN-A 255 / 256 / 232\\, BFH Gesundheit\\, Binningerstrasse 2\\, 4142 M\u00fcnchenstein",
-"DESCRIPTION": "Modul: Gesundheits\u00f6konomie und Gesundheitspolitik\\nArt: Beratung\\nForm: Pr\u00e4senz vor Ort\\nModulhandbuch noch nicht verf\u00fcgbar.",
+"DESCRIPTION": "Modul: Gesundheits\u00f6konomie und Gesundheitspolitik\\nArt: Beratung\\nForm: Pr\u00e4senz vor Ort",
 "CATEGORIES": "Gesundheits\u00f6konomie und Gesundheitspolitik",
 "TRANSP": "OPAQUE"
 },
@@ -4322,7 +4322,7 @@ null
 "DTEND;TZID=Europe/Zurich": "20270126T120000",
 "SUMMARY": "ENTF\u00c4LLT: G\u00d6P: Planetary Health: Kreislaufwirtschaft",
 "LOCATION": "SPEN-A 415\\, BFH Gesundheit\\, Binningerstrasse 2\\, 4142 M\u00fcnchenstein",
-"DESCRIPTION": "Modul: Gesundheits\u00f6konomie und Gesundheitspolitik\\nArt: Vorlesung\\nForm: Pr\u00e4senz vor Ort\\nModulhandbuch noch nicht verf\u00fcgbar.",
+"DESCRIPTION": "Modul: Gesundheits\u00f6konomie und Gesundheitspolitik\\nArt: Vorlesung\\nForm: Pr\u00e4senz vor Ort",
 "CATEGORIES": "Gesundheits\u00f6konomie und Gesundheitspolitik",
 "TRANSP": "OPAQUE"
 },
