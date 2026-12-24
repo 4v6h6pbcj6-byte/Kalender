@@ -1512,14 +1512,15 @@ BEGIN:VEVENT
 UID:bb26-20270112-1515-gop-72@bfh-lektionen
 DTSTAMP:20260928T214710Z
 DTSTART;TZID=Europe/Zurich:20270112T151500
-DTEND;TZID=Europe/Zurich:20270112T170000
+DTEND;TZID=Europe/Zurich:20270112T154000
 SUMMARY:GÖP: Beratung zu Positionspapier (online)
 LOCATION:Online (Link auf Moodle / MS Teams)
-DESCRIPTION:Modul: Gesundheitsökonomie und Gesundheitspolitik\nArt: Bera
- tung\nForm: Online\nPositionspapier. Beratung der Kleingruppe (insgesamt 
- 75 Min. pro Kleingruppe über alle Beratungen\; mehrere Räume = Gruppen)
- .\nVorbereitung (ca. 30 Min.): Fragen und Entwurf mitbringen (Thema\, The
- se\, Argumente\, Literatur).
+DESCRIPTION:Modul: Gesundheitsökonomie und Gesundheitspolitik\nArt: Beratu
+ ng\nForm: Online\nPositionspapier. Eigener Beratungstermin der Kleingruppe
+  (Gruppe 1, 25 Min., laut Padlet auf Moodle)\nBeratung der Kleingruppe (in
+ sgesamt 75 Min. pro Kleingruppe über alle Beratungen\; mehrere Räume = G
+ ruppen).\nVorbereitung (ca. 30 Min.): Fragen und Entwurf mitbringen (Thema
+ \, These\, Argumente\, Literatur).
 CATEGORIES:Gesundheitsökonomie und Gesundheitspolitik
 TRANSP:OPAQUE
 END:VEVENT
@@ -1643,15 +1644,16 @@ BEGIN:VEVENT
 UID:bb26-20270122-0815-wu544180@bfh-lektionen
 DTSTAMP:20261111T044625Z
 DTSTART;TZID=Europe/Zurich:20270122T081500
-DTEND;TZID=Europe/Zurich:20270122T100000
+DTEND;TZID=Europe/Zurich:20270122T084000
 SUMMARY:GÖP: Beratung Positionspapier
-LOCATION:SPEN-A 232 / 255 / 256\, BFH Gesundheit\, Binningerstrasse 2\, 4
- 142 Münchenstein
-DESCRIPTION:Modul: Gesundheitsökonomie und Gesundheitspolitik\nArt: Bera
- tung\nForm: Präsenz vor Ort\nPositionspapier. Beratung der Kleingruppe (
- insgesamt 75 Min. pro Kleingruppe über alle Beratungen\; mehrere Räume 
- = Gruppen).\nVorbereitung (ca. 30 Min.): Fragen und Entwurf mitbringen (T
- hema\, These\, Argumente\, Literatur).
+LOCATION:SPEN-A 232 / 255 / 256\, BFH Gesundheit\, Binningerstrasse 2\, 414
+ 2 Münchenstein
+DESCRIPTION:Modul: Gesundheitsökonomie und Gesundheitspolitik\nArt: Beratu
+ ng\nForm: Präsenz vor Ort\nPositionspapier. Eigener Beratungstermin der K
+ leingruppe (Gruppe 1, 25 Min., laut Padlet auf Moodle)\nBeratung der Klein
+ gruppe (insgesamt 75 Min. pro Kleingruppe über alle Beratungen\; mehrere 
+ Räume = Gruppen).\nVorbereitung (ca. 30 Min.): Fragen und Entwurf mitbrin
+ gen (Thema\, These\, Argumente\, Literatur).
 CATEGORIES:Gesundheitsökonomie und Gesundheitspolitik
 TRANSP:OPAQUE
 END:VEVENT
@@ -1771,15 +1773,16 @@ BEGIN:VEVENT
 UID:bb26-20270126-1515-gop-83@bfh-lektionen
 DTSTAMP:20260928T214710Z
 DTSTART;TZID=Europe/Zurich:20270126T151500
-DTEND;TZID=Europe/Zurich:20270126T170000
+DTEND;TZID=Europe/Zurich:20270126T154000
 SUMMARY:GÖP: Beratung zu Positionspapier
-LOCATION:SPEN-A 255 / 256 / 232\, BFH Gesundheit\, Binningerstrasse 2\, 4
- 142 Münchenstein
-DESCRIPTION:Modul: Gesundheitsökonomie und Gesundheitspolitik\nArt: Bera
- tung\nForm: Präsenz vor Ort\nPositionspapier. Beratung der Kleingruppe (
- insgesamt 75 Min. pro Kleingruppe über alle Beratungen\; mehrere Räume 
- = Gruppen).\nVorbereitung (ca. 30 Min.): Fragen und Entwurf mitbringen (T
- hema\, These\, Argumente\, Literatur).
+LOCATION:SPEN-A 255 / 256 / 232\, BFH Gesundheit\, Binningerstrasse 2\, 414
+ 2 Münchenstein
+DESCRIPTION:Modul: Gesundheitsökonomie und Gesundheitspolitik\nArt: Beratu
+ ng\nForm: Präsenz vor Ort\nPositionspapier. Eigener Beratungstermin der K
+ leingruppe (Gruppe 1, 25 Min., laut Padlet auf Moodle)\nBeratung der Klein
+ gruppe (insgesamt 75 Min. pro Kleingruppe über alle Beratungen\; mehrere 
+ Räume = Gruppen).\nVorbereitung (ca. 30 Min.): Fragen und Entwurf mitbrin
+ gen (Thema\, These\, Argumente\, Literatur).
 CATEGORIES:Gesundheitsökonomie und Gesundheitspolitik
 TRANSP:OPAQUE
 END:VEVENT
